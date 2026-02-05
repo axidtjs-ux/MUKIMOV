@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUKIMOV — K01 S Special Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">MUKIMOV<span>.</span></div>
+            
+            <div class="nav-right">
+                <a href="kob.html" class="icon-link" title="Личный кабинет">
+                    <i class="fas fa-user-circle" style="font-size: 22px; color: var(--text);"></i>
+                </a>
+                
+                <a href="Kor.html" class="cart-box">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cart-counter">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Чистый белый. Яркий синий.</h1>
+            <p>Удерживайте кнопку, чтобы забрать легенду.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="product-grid single-product-mode">
+            
+            <div class="product-card" data-id="k01s">
+                <div class="gift-badge">
+                    <i class="fas fa-gift"></i> + Мышь и Коврик
+                </div>
+                
+                <div class="img-wrapper">
+                    <img src="/file_00000000006471f5ac1515628299a3f0.png" alt="MUKIMOV K01 S">
+                </div>
+                
+                <div class="product-info">
+                    <div class="title-row">
+                        <h3>Клавиатура-MUKIMOV K01 S</h3>
+                        <button class="settings-btn" title="Характеристики">
+                            <i class="fas fa-cog"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="price-container">
+                        <span class="old-price">170 с</span>
+                        <span class="price">99 с</span>
+                    </div>
+
+                    <div class="hold-button-container">
+                        <button class="hold-button">
+                            <span class="btn-text">В корзину</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Характеристики</h2>
+            <div class="specs-list">
+                <div class="spec-item"><strong>Тип:</strong> <span id="spec-type">Механическая</span></div>
+                <div class="spec-item"><strong>Подсветка:</strong> <span id="spec-light">Ice Blue RGB</span></div>
+                <div class="spec-item"><strong>Цвет:</strong> <span id="spec-color">Чистый белый</span></div>
+                <div class="spec-item"><strong>Комплект:</strong> <span id="spec-gift">Мышь + Коврик</span></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="okno.js"></script>
+</body>
+</html>

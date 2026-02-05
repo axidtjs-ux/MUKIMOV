@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление — MUKIMOV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="offer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">MUKIMOV<span>.</span></div>
+            <a href="Kor.html" class="back-link">В корзину</a>
+        </div>
+    </header>
+
+    <main class="container offer-page">
+        <div class="offer-card">
+            <h2>Детали доставки</h2>
+            <div class="product-preview">
+                <strong>MUKIMOV K01 S (Комплект)</strong>
+                <span>99 с</span>
+            </div>
+            
+            <form id="offer-form">
+                <div class="form-group">
+                    <label>Адрес доставки</label>
+                    <textarea id="address" rows="3" placeholder="Улица, дом, квартира, ориентир" required></textarea>
+                </div>
+                
+                <div class="payment-info">
+                    <p><i class="fas fa-info-circle"></i> Оплата производится через DC Next.</p>
+                </div>
+
+                <button type="submit" class="pay-button">
+                    <img src="/1770237355713.png" alt="DC" style="height: 60px; vertical-align: middle; margin-right: 20px;">
+                    Оплатить 99 с
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <script src="offer.js"></script>
+</body>
+</html>

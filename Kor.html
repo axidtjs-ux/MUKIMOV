@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — MUKIMOV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Kor.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo"><a href="index.html">MUKIMOV<span>.</span></a></div>
+            <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Назад</a>
+        </div>
+    </header>
+
+    <main class="container cart-page">
+        <h1>Ваш заказ</h1>
+        
+        <div class="cart-layout">
+            <div id="cart-items" class="cart-items-list"></div>
+
+            <div class="order-summary">
+                <h3>Итого</h3>
+                <div class="summary-row">
+                    <span>Товары:</span>
+                    <span id="total-price">0 с</span>
+                </div>
+                <div class="summary-row">
+                    <span>Доставка:</span>
+                    <span>Бесплатно</span>
+                </div>
+                <hr>
+                <div class="summary-row total">
+                    <span>К оплате:</span>
+                    <strong id="final-price">0 с</strong>
+                </div>
+
+                <div class="swipe-container" id="swipe-container">
+                    <div class="swipe-track">
+                        <span class="swipe-text">Проведите для оформления</span>
+                        <div class="swipe-handle" id="swipe-handle">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="Kor.js"></script>
+</body>
+</html>

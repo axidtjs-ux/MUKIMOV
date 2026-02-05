@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel — MUKIMOV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Boss.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">MUKIMOV <span>Admin</span></div>
+            <a href="index.html" class="back-link">В магазин</a>
+        </div>
+    </header>
+
+    <main class="container admin-page">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Продано товаров</h3>
+                <span id="total-sales">0</span>
+            </div>
+            <div class="stat-card">
+                <h3>Выручка</h3>
+                <span id="total-revenue">0 с</span>
+            </div>
+        </div>
+
+        <h2 style="margin: 30px 0 15px;">Управление заказами</h2>
+        <div class="table-wrapper">
+            <table class="orders-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Телефон</th>
+                        <th>Адрес</th>
+                        <th>Сумма</th>
+                        <th>Статус</th>
+                        <th>Действие</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-orders-list">
+                    </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="Boss.js"></script>
+</body>
+</html>

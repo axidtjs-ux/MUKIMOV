@@ -1,0 +1,11 @@
+.admin-page { padding: 40px 20px; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+.stat-card { background: white; padding: 20px; border-radius: 18px; box-shadow: 0 4px 15px rgba(0,0,0,0.03); }
+.stat-card h3 { font-size: 14px; color: var(--secondary-text); margin-bottom: 5px; }
+.stat-card span { font-size: 28px; font-weight: 700; color: var(--text); }
+
+.table-wrapper { overflow-x: auto; background: white; border-radius: 20px; padding: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.03); }
+.orders-table { width: 100%; border-collapse: collapse; min-width: 600px; }
+.orders-table th { text-align: left; padding: 15px; color: var(--secondary-text); font-weight: 500; font-size: 14px; border-bottom: 1px solid #eee; }
+.orders-table td { padding: 15px; border-bottom: 1px solid #f9f9f9; font-size: 14px; }
+.orders-table select { padding: 5px; border-radius: 8px; border: 1px solid #ddd; background: #fff; font-size: 13px; }

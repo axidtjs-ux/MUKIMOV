@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль — MUKIMOV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kob.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo"><a href="index.html">MUKIMOV<span>.</span></a></div>
+            <div class="nav-right">
+                <a href="index.html" class="back-link">Магазин</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container profile-page">
+        <div id="auth-section" class="auth-card">
+            <h2>Вход / Регистрация</h2>
+            <form id="auth-form">
+                <div class="phone-input-group">
+                    <span class="country-code">+992</span>
+                    <input type="tel" id="phone" placeholder="900 000 000" maxlength="9" pattern="\d{9}" required>
+                </div>
+                
+                <div class="password-input-group">
+                    <input type="password" id="password" placeholder="Пароль" required>
+                    <i class="fas fa-eye toggle-password" id="toggle-password"></i>
+                </div>
+                
+                <button type="submit" class="hold-button">Продолжить</button>
+            </form>
+        </div>
+
+        <div id="user-section" class="user-dashboard" style="display: none;">
+            <div class="user-info">
+                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                <h2 id="display-phone">---</h2>
+                <button id="logout-btn" class="logout-link">Выйти</button>
+                <div style="margin-top: 10px;">
+                   <a href="404.html" id="admin-link" style="display:none; color: var(--primary); font-size: 14px;">Панель администратора</a>
+                </div>
+            </div>
+
+            <div class="orders-section">
+                <h3>Мои заказы</h3>
+                <div id="orders-list"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="kob.js"></script>
+</body>
+</html>

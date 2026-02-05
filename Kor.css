@@ -1,0 +1,218 @@
+/* Основные переменные для страховки, если их нет в style.css */
+:root {
+    --primary: #007AFF;
+    --danger: #ff3b30; /* Красный для удаления */
+    --bg-gray: #f2f2f7;
+    --text-main: #1c1c1e;
+    --text-secondary: #8e8e93;
+}
+
+.cart-page { 
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cart-layout { 
+    display: grid; 
+    grid-template-columns: 1fr 350px; 
+    gap: 30px; 
+    margin-top: 30px; 
+    align-items: start; /* Чтобы правая колонка не растягивалась */
+}
+
+/* --- СТИЛИ ТОВАРА (Доработано) --- */
+.cart-item { 
+    background: #fff; 
+    padding: 15px 20px; 
+    border-radius: 18px; 
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03); 
+    margin-bottom: 15px; /* Отступ между товарами */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Эффект наведения для ощущения "живого" интерфейса */
+.cart-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.cart-item img { 
+    width: 70px; 
+    height: 70px; 
+    object-fit: contain; 
+    background: #f9f9f9;
+    border-radius: 12px;
+    padding: 5px;
+}
+
+/* Блок с названием и ценой (растягиваем его) */
+.item-info {
+    flex: 1; /* Занимает все свободное место */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.item-info h4 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-main, #000);
+    line-height: 1.2;
+}
+
+.item-info p {
+    margin: 0;
+    font-size: 15px;
+}
+
+/* Кнопка удаления (Была без стилей) */
+.remove-btn {
+    background: transparent;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    color: #c7c7cc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.remove-btn:hover {
+    background: rgba(255, 59, 48, 0.1);
+    color: var(--danger, #ff3b30);
+    transform: scale(1.1);
+}
+
+.remove-btn i {
+    font-size: 16px;
+}
+
+/* --- СВОДКА ЗАКАЗА --- */
+.order-summary { 
+    background: #fff; 
+    padding: 25px; 
+    border-radius: 24px; 
+    position: sticky; 
+    top: 20px; /* Немного выше */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05); 
+    z-index: 10;
+}
+
+.order-summary h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.summary-row { 
+    display: flex; 
+    justify-content: space-between; 
+    margin: 12px 0; 
+    color: var(--text-secondary, #8e8e93); 
+    font-size: 15px;
+}
+
+.summary-row.total { 
+    color: #000; 
+    font-size: 20px; 
+    margin-top: 20px; 
+    font-weight: 700;
+    align-items: center;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #efeff4;
+    margin: 20px 0;
+}
+
+/* --- SWIPE BUTTON (Оптимизация) --- */
+.swipe-container { 
+    margin-top: 25px; 
+    width: 100%; 
+    height: 60px; 
+    background: var(--bg-gray, #f2f2f7); 
+    border-radius: 30px; 
+    position: relative; 
+    overflow: hidden; 
+    user-select: none; 
+    -webkit-user-select: none; /* Для Safari */
+}
+
+.swipe-track { 
+    width: 100%; 
+    height: 100%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+
+.swipe-text { 
+    font-size: 15px; 
+    font-weight: 500;
+    color: #8e8e93; 
+    pointer-events: none; 
+    transition: opacity 0.2s;
+}
+
+.swipe-handle { 
+    position: absolute; 
+    left: 5px; 
+    top: 5px; 
+    width: 50px; 
+    height: 50px; 
+    background: var(--primary, #007AFF); 
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    color: white; 
+    cursor: grab; 
+    z-index: 2; 
+    box-shadow: 0 3px 8px rgba(0, 122, 255, 0.3);
+    
+    /* ОПТИМИЗАЦИЯ ПРОИЗВОДИТЕЛЬНОСТИ */
+    touch-action: none; /* Запрещает скролл страницы при касании кнопки */
+    will-change: transform; /* Сообщает браузеру, что элемент будет двигаться */
+}
+
+.swipe-handle:active {
+    cursor: grabbing;
+    transform: scale(0.98); /* Эффект нажатия */
+}
+
+.swipe-container.disabled { 
+    opacity: 0.5; 
+    pointer-events: none; 
+    filter: grayscale(1);
+}
+
+/* --- АДАПТИВНОСТЬ --- */
+@media (max-width: 850px) { 
+    .cart-page {
+        padding: 20px 15px;
+    }
+
+    .cart-layout { 
+        grid-template-columns: 1fr; 
+        gap: 20px;
+    } 
+
+    .order-summary {
+        position: static; /* На мобильных убираем липкость, чтобы не мешало */
+        margin-top: 10px;
+    }
+    
+    .cart-item {
+        padding: 12px;
+    }
+}
